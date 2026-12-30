@@ -1,0 +1,20 @@
+Package: bartcommute
+Title: Plan bart to commute to uc berkeley at 9am
+Version: 0.1.0
+Authors@R: 
+    person("Avery", "Xie", , "averyxie-225@users.noreply.github.com", role = c("aut", "cre"))
+Description: Wraps the BART API to list stations and plan trips that arrive by a given time. Includes a data set of commutes from every BART station to Downtown Berkeley and a function that estimates the weekly cost of commuting.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    dplyr,
+    httr2,
+    lubridate
+RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 3.5)
+LazyData: true
